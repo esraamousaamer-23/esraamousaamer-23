@@ -31,3 +31,7 @@ Active Directory، Group Policy، DHCP، مشاركة الملفات، Remote De
 ## اللغات
 
 العربية: اللغة الأم · الإنجليزية: طلاقة.
+
+## تواصل
+
+- [LinkedIn](https://www.linkedin.com/in/eng-esraa-mousa/)
