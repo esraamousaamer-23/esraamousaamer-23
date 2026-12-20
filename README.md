@@ -1,20 +1,14 @@
-# مرحباً، أنا إسراء موسى 👋
+# أهلاً، أنا إسراء موسى 👋
 
-🎨 مصممة جرافيك | 🛡️ مهتمة بالأمن السيبراني | 🐍 مطوّرة Python
-
-أعمل في التصميم والهوية البصرية، وأطوّر مشاريع تقنية تجمع بين البرمجة والتصميم.
+أتعلم البرمجة باستخدام Python، وأطوّر مشاريع وأدوات تقنية. مهتمة بالأمن السيبراني ونظام Linux.
 
 ## مشاريعي
 
-- **[Skill Nexus](https://github.com/esraamousaamer-23/skill-nexus)** — اختبار تفاعلي من 5 خطوات بـPython يساعد الطلاب على استكشاف مسارهم التقني المناسب، مثل الأمن السيبراني وتصميم UI/UX وتطوير الويب.
-- **[Cyber Security Toolkit](https://github.com/esraamousaamer-23/cyber-security-toolkit)** — تطبيق Python بواجهة Tkinter يضم فحص منافذ، وتقييم قوة كلمات المرور، وتشفير الملفات.
+- **[Skill Nexus](https://github.com/esraamousaamer-23/skill-nexus)** — تطبيق تفاعلي يساعد الطلاب على استكشاف المسار التقني المناسب.
+- **[Cyber Security Toolkit](https://github.com/esraamousaamer-23/cyber-security-toolkit)** — برنامج Python بواجهة Tkinter لفحص المنافذ، وتقييم قوة كلمات المرور، وتشفير الملفات.
 
-## مهاراتي
+## التقنيات
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white) ![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-## تواصل معي
-
-[LinkedIn](https://www.linkedin.com/in/esraa-mousa-designer) · [Behance](https://www.behance.net/esraamousa034)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Kali_Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
